@@ -1,0 +1,5 @@
+[Default Applications]
+application/x-trash=org.xfce.mousepad.desktop
+
+[Added Associations]
+application/x-trash=org.xfce.mousepad.desktop;
